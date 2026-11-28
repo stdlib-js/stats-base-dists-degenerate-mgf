@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-11-28)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`516495a`](https://github.com/stdlib-js/stdlib/commit/516495a62865431ea163a73ae399b369bed8ba98) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/mgf` [(#16926)](https://github.com/stdlib-js/stdlib/pull/16926) _(by Razeen Shaheed)_
 -   [`fc38da1`](https://github.com/stdlib-js/stdlib/commit/fc38da1a46f93f15193f2e2072077027f4f2af24) - **docs:** fix example [(#14152)](https://github.com/stdlib-js/stdlib/pull/14152) _(by Philipp Burckhardt, Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -31,10 +32,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
